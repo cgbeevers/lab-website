@@ -28,6 +28,7 @@ To use a custom address such as a URI subdomain, add it under
 | `research.qmd` | Research areas and key papers |
 | `people.qmd` | PI, students, postdocs, RAs, alumni |
 | `publications.qmd` | Publication list, grouped by year |
+| `resources.qmd` | Measures and materials others can use (for example the DAS-SF) |
 | `participate.qmd` | Studies that are recruiting |
 | `join.qmd` | Information for prospective students and RAs, plus contact details |
 | `news/` | One file per news item; they appear on the News page and home page |
