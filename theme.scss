@@ -1,0 +1,25 @@
+/*-- scss:defaults --*/
+// Lab colors: URI navy, Keaney blue, and a coral accent
+$navy: #002147;
+$sky: #68abe8;
+$coral: #e8603c;
+$panel: #eef4fa;
+
+$font-family-sans-serif: "Libre Franklin", system-ui, -apple-system, "Segoe UI", sans-serif;
+$font-size-base: 1.0625rem;
+$body-color: #0e1a2b;
+$primary: #0b56a4;
+$link-color: #0b56a4;
+$headings-font-weight: 800;
+$headings-color: #0e1a2b;
+$navbar-bg: $navy;
+$navbar-fg: #ffffff;
+$footer-bg: $navy;
+$footer-fg: #b9cde3;
+
+/*-- scss:rules --*/
+h1, h2, h3 { line-height: 1.1; }
+h1.title { font-size: clamp(2.2rem, 4.5vw, 3rem); }
+h2 { font-size: clamp(1.7rem, 3.2vw, 2.4rem); margin-top: 2.2rem; border-bottom: none; }
+.navbar-brand .navbar-title { font-weight: 800; }
+.nav-footer a { color: #dbe9f7; }
