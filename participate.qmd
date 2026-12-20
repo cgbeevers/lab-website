@@ -1,0 +1,24 @@
+---
+title: "Participate in a study"
+---
+
+::: {.lede}
+Our studies help us learn how to make mental health support easier to reach. Many can be done from home with a smartphone or computer.
+:::
+
+::: {.empty}
+### No studies are recruiting right now {.unnumbered}
+New studies will be listed here as they open. For questions about research participation, email [christopher.beevers@uri.edu](mailto:christopher.beevers@uri.edu).
+:::
+
+<!--
+When a study opens, replace the box above with a block like this:
+
+::: {.card-x}
+### Study name {.unnumbered}
+**Who can take part:** adults 18+ who ...
+**What's involved:** ...
+**Compensation:** ...
+[Check if you're eligible](https://link-to-screener)
+:::
+-->
