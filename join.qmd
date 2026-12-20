@@ -1,0 +1,28 @@
+---
+title: "Join the lab"
+---
+
+::: {.lede}
+We welcome people interested in technology, data science and clinical psychology who want to make mental health care easier to reach.
+:::
+
+::: {.cards}
+::: {.card-x}
+### Prospective graduate students {.unnumbered}
+Dr. Beevers mentors students through URI's Clinical Psychology PhD program. He is not accepting new doctoral students for the 2027–2028 academic year. Check his [faculty profile](https://web.uri.edu/psychology/meet/christopher-g-beevers/) for updates on future years.
+:::
+::: {.card-x}
+### Postdoctoral fellows {.unnumbered}
+Openings will be posted here when available. If you're interested in digital phenotyping or digital interventions, feel free to email to ask about future opportunities.
+:::
+::: {.card-x}
+### Undergraduate research assistants {.unnumbered}
+Research assistants help run studies, code speech and sensing data, and learn research methods. Email to ask about openings for the coming semester.
+:::
+:::
+
+## Contact
+
+**Visit:** Social Science Research Center, Room 121 (second floor, directly above the Ryan Institute), University of Rhode Island, Kingston, RI
+
+**Email:** [christopher.beevers@uri.edu](mailto:christopher.beevers@uri.edu)
