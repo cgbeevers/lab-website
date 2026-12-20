@@ -18,6 +18,11 @@ We used item response theory to develop two 9-item versions of the widely used 4
 
 **Please cite:** Beevers, C. G., Strong, D. R., Meyer, B., Pilkonis, P. A., & Miller, I. R. (2007). Efficiently assessing negative cognition in depression: An item response theory analysis of the Dysfunctional Attitude Scale. *Psychological Assessment, 19*(2), 199–209. [https://doi.org/10.1037/1040-3590.19.2.199](https://doi.org/10.1037/1040-3590.19.2.199)
 
-## More open materials
+## Open data, preprints, posters and talks
 
-Many other materials from our work at UT Austin are kept in public repositories, including open datasets, preprints, posters and talks, the lab manual and student guides, and recorded tutorials on R programming and simulation. See the [Open Materials page](http://labs.la.utexas.edu/beevers/open-materials/) on the Mood Disorders Lab website for links to all of them.
+Materials from the lab's earlier work at UT Austin (the Mood Disorders Lab) are kept in public repositories:
+
+- **Open data:** [Mood Disorders Lab collection on the Texas Data Repository](https://dataverse.tdl.org/dataverse/mdl?q=&types=dataverses)
+- **Preprints:** [Preprints on OSF](https://osf.io/preprints/discover?q=Beevers)
+- **Posters and talks:** [Collection on Texas ScholarWorks](https://repositories.lib.utexas.edu/handle/2152/74976)
+- **Dissertations:** [Collection on Texas ScholarWorks](https://repositories.lib.utexas.edu/handle/2152/75715)
