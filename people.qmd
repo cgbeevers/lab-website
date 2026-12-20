@@ -1,0 +1,54 @@
+---
+title: "People"
+---
+
+<!--
+To add a headshot: put the photo in the images/ folder (for example images/beevers.jpg),
+then replace the line  <div class="av" aria-hidden="true">CB</div>
+with              <img src="images/beevers.jpg" alt="Christopher G. Beevers">
+-->
+
+```{=html}
+<div class="pi">
+  <div class="av" aria-hidden="true">CB</div>
+  <div>
+    <h3>Christopher G. Beevers, PhD</h3>
+    <div class="role">Prochaska Endowed Professor of Individual and Population Health</div>
+    <p>Dr. Beevers is a clinical psychologist in the Department of Psychology, where he is also Director of Graduate Studies. He studies the causes and treatment of depression and anxiety, with a growing focus on voice, passive sensing and scalable digital interventions. Before coming to the University of Rhode Island, he directed the Mood Disorders Lab at the University of Texas at Austin.</p>
+    <p><a href="https://web.uri.edu/psychology/meet/christopher-g-beevers/">Faculty profile at URI</a> · <a href="mailto:christopher.beevers@uri.edu">christopher.beevers@uri.edu</a></p>
+  </div>
+</div>
+```
+
+## Graduate students
+
+::: {.slot}
+Names, photos and short bios of graduate students will go here.
+:::
+
+<!--
+Copy this block for each person:
+
+::: {.card-x}
+### First Last {.unnumbered}
+PhD student, Clinical Psychology. One or two sentences on research interests.
+:::
+-->
+
+## Postdoctoral fellows
+
+::: {.slot}
+Names, photos and short bios of postdoctoral fellows will go here.
+:::
+
+## Research assistants
+
+::: {.slot}
+Undergraduate and post-baccalaureate team members will go here.
+:::
+
+## Alumni
+
+::: {.slot}
+Former lab members and where they are now will go here.
+:::
