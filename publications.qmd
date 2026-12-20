@@ -1,0 +1,47 @@
+---
+title: "Publications"
+---
+
+::: {.lede}
+Selected recent publications. Lab members' names are in bold. For a complete list, see [Dr. Beevers' publications on PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Beevers+CG%5BAuthor%5D&sort=date).
+:::
+
+<!--
+To add a paper, copy one line under the right year:
+- Authors. Title. *Journal*. [https://doi.org/...](https://doi.org/...)
+Put lab members in **bold**.
+-->
+
+::: {.pubs}
+
+## 2026
+
+- **Beevers CG**, Stewart RA, Brady O, Hsu KJ. [Voice-derived speech features of anhedonia in adults with depression: Exploratory secondary analysis of a semistructured clinical interview](https://doi.org/10.2196/94315). *JMIR Formative Research*.
+- Pearson R, Harris E, Metts A, **Beevers CG**, Pfeiffer PN, Creech S. [Deprexis for veteran depression: Open-label pilot trial examining feasibility, acceptability, and preliminary efficacy](https://doi.org/10.2196/86899). *JMIR Formative Research*.
+- Pearson R, Mignogna J, Metts A, **Beevers CG**, Post EP, Creech SK. [A qualitative study of digital CBT for veteran depression: Treatment experiences and recommendations for healthcare system integration](https://doi.org/10.1016/j.psychres.2026.117176). *Psychiatry Research*.
+- McNamara ME, Weisenburger RL, McSpadden BA, **Beevers CG**. [Who exhibits cognitive biases? Mapping heterogeneity in attention, interpretation, and rumination in depression](https://doi.org/10.1037/abn0001082). *Journal of Psychopathology and Clinical Science*.
+
+## 2025
+
+- Richter T, Shani R, Tal S, et al., including **Beevers CG**. [Machine learning meta-analysis identifies individual characteristics moderating cognitive intervention efficacy for anxiety and depression symptoms](https://doi.org/10.1038/s41746-025-01449-w). *npj Digital Medicine*.
+- Weisenburger RL, Dainer-Best J, Zisser M, McNamara ME, **Beevers CG**. [Negative self-referent cognition predicts future depression symptom change: An intensive sampling approach](https://doi.org/10.1080/02699931.2024.2400298). *Cognition and Emotion*.
+- Fadrigon B, Tseng A, Weisenburger RL, Levihn-Coon A, McNamara ME, Shumake J, Smits JAJ, Dennis-Tiwary TA, **Beevers CG**. [Efficacy of traditional and gamified attention bias modification for depression: Study protocol for a randomized controlled trial](https://doi.org/10.1016/j.cct.2024.107797). *Contemporary Clinical Trials*.
+- Barrett DW, **Beevers CG**, Gonzalez-Lima F. [Augmenting internet-based cognitive behavioral therapy for major depressive disorder with transcranial infrared laser stimulation](https://doi.org/10.1016/j.bpsgos.2025.100449). *Biological Psychiatry Global Open Science*.
+
+## 2024
+
+- Weisenburger RL, Mullarkey MC, Labrada J, Labrousse D, Yang MY, MacPherson AH, Hsu KJ, Ugail H, Shumake J, **Beevers CG**. [Conversational assessment using artificial intelligence is as clinically useful as depression scales and preferred by users](https://doi.org/10.1016/j.jad.2024.01.212). *Journal of Affective Disorders*.
+- Zisser M, Shumake J, **Beevers CG**. [Complex emotion dynamics contribute to the prediction of depression: A machine learning and time series feature extraction approach](https://doi.org/10.1007/s42761-024-00249-x). *Affective Science*.
+- Deisenhofer AK, Barkham M, Beierl ET, et al., including **Beevers CG**. [Implementing precision methods in personalizing psychological therapies: Barriers and possible ways forward](https://doi.org/10.1016/j.brat.2023.104443). *Behaviour Research and Therapy*.
+
+## 2022
+
+- McNamara ME, Zisser M, **Beevers CG**, Shumake J. [Not just "big" data: Importance of sample size, measurement error, and uninformative predictors for developing prognostic models for digital interventions](https://doi.org/10.1016/j.brat.2022.104086). *Behaviour Research and Therapy*.
+- Hsu KJ, Shumake J, Caffey K, Risom S, Labrada J, Smits JAJ, Schnyer DM, **Beevers CG**. [Efficacy of attention bias modification training for depressed adults: A randomized clinical trial](https://doi.org/10.1017/S0033291721000702). *Psychological Medicine*.
+
+## 2021
+
+- **Beevers CG**, Hsu KJ, Schnyer DM, Smits JAJ, Shumake J. [Change in negative attention bias mediates the association between attention bias modification training and depression symptom improvement](https://doi.org/10.1037/ccp0000683). *Journal of Consulting and Clinical Psychology*.
+- Furukawa TA, Suganuma A, Ostinelli EG, et al., including **Beevers CG**. [Dismantling, optimising, and personalising internet cognitive behavioural therapy for depression: A systematic review and component network meta-analysis using individual participant data](https://doi.org/10.1016/S2215-0366%2821%2900077-8). *The Lancet Psychiatry*.
+
+:::
