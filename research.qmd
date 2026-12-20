@@ -20,7 +20,7 @@ We also study conversational assessment, in which people describe how they are d
 
 ## Scalable digital interventions
 
-Most people with depression or anxiety never receive evidence-based care. We develop and test treatments that can reach people outside the clinic, including internet-delivered cognitive behavioral therapy and attention training programs. Current work includes testing the Deprexis program with veterans, studying how digital treatment can fit into health systems, and comparing traditional and gamified versions of attention training.
+Most people with depression or anxiety never receive evidence-based care. We develop and test treatments that can reach people outside the clinic, including internet-delivered cognitive behavioral therapy and attention training programs. Current work includes testing the Deprexis program with veterans and studying how digital treatment can fit into health systems. We are also running an NIMH-funded confirmatory efficacy trial that compares traditional and gamified attention bias modification for depression (R01MH131750; Beevers, PI). The trial's design is described in the study protocol listed below.
 
 **Key papers**
 
