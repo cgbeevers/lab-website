@@ -3,7 +3,7 @@ title: "Publications"
 ---
 
 ::: {.lede}
-Selected recent publications. Lab members' names are in bold. For a complete list, see [Dr. Beevers' publications on PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Beevers+CG%5BAuthor%5D&sort=date).
+Selected publications. Lab members' names are in bold. For a complete list, see [Dr. Beevers' publications on PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Beevers+CG%5BAuthor%5D&sort=date).
 :::
 
 <!--
@@ -43,5 +43,9 @@ Put lab members in **bold**.
 
 - **Beevers CG**, Hsu KJ, Schnyer DM, Smits JAJ, Shumake J. [Change in negative attention bias mediates the association between attention bias modification training and depression symptom improvement](https://doi.org/10.1037/ccp0000683). *Journal of Consulting and Clinical Psychology*.
 - Furukawa TA, Suganuma A, Ostinelli EG, et al., including **Beevers CG**. [Dismantling, optimising, and personalising internet cognitive behavioural therapy for depression: A systematic review and component network meta-analysis using individual participant data](https://doi.org/10.1016/S2215-0366%2821%2900077-8). *The Lancet Psychiatry*.
+
+## 2007
+
+- **Beevers CG**, Strong DR, Meyer B, Pilkonis PA, Miller IR. [Efficiently assessing negative cognition in depression: An item response theory analysis of the Dysfunctional Attitude Scale](https://doi.org/10.1037/1040-3590.19.2.199). *Psychological Assessment*. The short-form scales (DAS-SF) are available on our [Resources page](resources.qmd).
 
 :::
