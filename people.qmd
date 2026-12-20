@@ -20,6 +20,17 @@ with              <img src="images/beevers.jpg" alt="Christopher G. Beevers">
 </div>
 ```
 
+## Postdoctoral fellow
+
+::: {.cards}
+::: {.card-x}
+### Rochelle (Shellie) Stewart, PhD {.unnumbered}
+[Postdoctoral Research Fellow, Austin, Texas]{.role}
+
+Shellie studies the structure and measurement of transdiagnostic dimensions of psychopathology, using eye tracking and new measurement methods to capture how cognitive and behavioral processes in depression change over time. She supports the lab's NIMH-funded trial comparing traditional and gamified attention bias modification for depression (R01MH131750).
+:::
+:::
+
 ## Graduate students
 
 ::: {.lede}
@@ -77,7 +88,7 @@ Mike earned his PhD in clinical psychology in the Mood Disorders Lab at UT Austi
 ### Jason Shumake, PhD {.unnumbered}
 [Data scientist, Austin, Texas]{.role}
 
-Jason builds statistical and machine learning models from longitudinal data to predict behavior and treatment response. He has been a close collaborator of the lab for many years, working with brain imaging, eye tracking, passive sensing and self-report data.
+Jason builds statistical and machine learning models from longitudinal data to predict behavior and treatment response. He has been a close collaborator of the lab for many years, working with brain imaging, eye tracking, passive sensing and self-report data. He supports the lab's NIMH-funded trial comparing traditional and gamified attention bias modification for depression (R01MH131750).
 :::
 :::
 
