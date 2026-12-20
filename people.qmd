@@ -94,6 +94,18 @@ Jason builds statistical and machine learning models from longitudinal data to p
 
 ## Alumni
 
-::: {.slot}
-Former lab members and where they are now will go here.
-:::
+Former lab members and where they are now.
+
+### Postdoctoral fellows {.unnumbered}
+
+- **Kean Hsu, PhD:** Assistant Professor of Psychology, National University of Singapore
+- **Igor Marchetti, PhD:** Associate Professor of Clinical Psychology, University of Trieste, Italy
+- **Congyu (Peter) Wu, PhD:** Assistant Professor of Systems Science and Industrial Engineering, Binghamton University
+
+### Graduate students {.unnumbered}
+
+- **Tony Wells, PhD:** Professor of Psychology, Oklahoma State University
+- **Molly McNamara, PhD:** McLean Hospital / Harvard Medical School
+- **Seth Disner, PhD:** Assistant Professor of Psychiatry, University of Minnesota, and Staff Psychologist, Minneapolis VA Health Care System
+- **Alissa Ellis, PhD:** Clinical neuropsychologist, Department of Psychiatry, UCLA Semel Institute
+- **Peter Clasen, PhD:** Research manager, Google
