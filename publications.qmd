@@ -3,7 +3,7 @@ title: "Publications"
 ---
 
 ::: {.lede}
-Selected publications. Lab members' names are in bold. For a complete list, see [Dr. Beevers' publications on PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Beevers+CG%5BAuthor%5D&sort=date).
+Selected publications. Lab members' names are in bold. For a complete list, see Dr. Beevers' [Google Scholar profile](https://scholar.google.com/citations?user=p8tW9IwAAAAJ&hl=en) or his [publications on PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Beevers+CG%5BAuthor%5D&sort=date).
 :::
 
 <!--
