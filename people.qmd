@@ -22,29 +22,63 @@ with              <img src="images/beevers.jpg" alt="Christopher G. Beevers">
 
 ## Graduate students
 
-::: {.slot}
-Names, photos and short bios of graduate students will go here.
+::: {.lede}
+Dr. Beevers continues to advise these students in the Clinical Psychology PhD program at the University of Texas at Austin, working with them remotely.
+:::
+
+::: {.cards}
+::: {.card-x}
+### Andrew Levihn-Coon, B.A. {.unnumbered}
+[PhD student, Clinical Psychology, UT Austin]{.role}
+
+Andrew studies behavior change interventions for depression, such as exercise, sleep and social engagement, and how mobile sensing data can be used to personalize treatment.
+:::
+::: {.card-x}
+### Rachel Weisenburger, B.A. {.unnumbered}
+[PhD student, Clinical Psychology, UT Austin]{.role}
+
+Rachel studies cognitive biases and negative self-referent thinking in depression, how they shape self-view and relationships, and new ways of assessing depression, including conversational assessment.
+:::
+::: {.card-x}
+### Olivia Brady, M.A. {.unnumbered}
+[PhD student, Clinical Psychology, UT Austin]{.role}
+
+Olivia studies how suicidal ideation and emotions change over time, and how features of a person's voice can signal anhedonia and other symptoms.
+:::
+::: {.card-x}
+### Claire Landon, B.S. {.unnumbered}
+[PhD student, Clinical Psychology, UT Austin]{.role}
+
+Claire studies cognitive and emotional processes in depression and anxiety, especially how biases in learning and memory shape negative beliefs.
+:::
 :::
 
 <!--
-Copy this block for each person:
+Copy this block for each new person:
 
 ::: {.card-x}
 ### First Last {.unnumbered}
-PhD student, Clinical Psychology. One or two sentences on research interests.
+[Role]{.role}
+
+One or two sentences on research interests.
 :::
 -->
 
-## Postdoctoral fellows
+## Collaborators
 
-::: {.slot}
-Names, photos and short bios of postdoctoral fellows will go here.
+::: {.cards}
+::: {.card-x}
+### Michael Mullarkey, PhD {.unnumbered}
+[Computer engineer, Denver, Colorado]{.role}
+
+Mike earned his PhD in clinical psychology in the Mood Disorders Lab at UT Austin and now builds data science and machine learning systems for digital mental health. He collaborates with the lab on prediction modeling and scalable digital tools. [Website](https://mcmullarkey.github.io/) · [LinkedIn](https://www.linkedin.com/in/mcmullarkey/)
 :::
+::: {.card-x}
+### Jason Shumake, PhD {.unnumbered}
+[Data scientist, Austin, Texas]{.role}
 
-## Research assistants
-
-::: {.slot}
-Undergraduate and post-baccalaureate team members will go here.
+Jason builds statistical and machine learning models from longitudinal data to predict behavior and treatment response. He has been a close collaborator of the lab for many years, working with brain imaging, eye tracking, passive sensing and self-report data.
+:::
 :::
 
 ## Alumni
