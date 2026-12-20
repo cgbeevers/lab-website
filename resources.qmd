@@ -1,0 +1,19 @@
+---
+title: "Resources"
+---
+
+::: {.lede}
+Measures and materials from our research that you are welcome to use in your own research.
+:::
+
+## Dysfunctional Attitude Scale – Short Form (DAS-SF)
+
+We used item response theory to develop two 9-item versions of the widely used 40-item Dysfunctional Attitude Scale – Form A (Weissman, 1979).
+
+::: {.card-x}
+**[Download the DAS-SF scales and scoring](https://doi.org/10.26153/tsw/2144)**
+
+**Free for research use.** You do not need to request permission to use the DAS-SF for research purposes.
+:::
+
+**Please cite:** Beevers, C. G., Strong, D. R., Meyer, B., Pilkonis, P. A., & Miller, I. R. (2007). Efficiently assessing negative cognition in depression: An item response theory analysis of the Dysfunctional Attitude Scale. *Psychological Assessment, 19*(2), 199–209. [https://doi.org/10.1037/1040-3590.19.2.199](https://doi.org/10.1037/1040-3590.19.2.199)
