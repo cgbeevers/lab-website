@@ -1,0 +1,38 @@
+project:
+  type: website
+  output-dir: _site
+
+website:
+  title: "URI Digital Mental Health Lab"
+  description: "Passive sensing and digital interventions for mood and anxiety, at the University of Rhode Island."
+  search: true
+  navbar:
+    background: "#002147"
+    foreground: "#ffffff"
+    right:
+      - href: research.qmd
+        text: Research
+      - href: people.qmd
+        text: People
+      - href: publications.qmd
+        text: Publications
+      - href: participate.qmd
+        text: Participate
+      - href: join.qmd
+        text: Join
+      - href: news.qmd
+        text: News
+  page-footer:
+    background: "#002147"
+    left: |
+      URI Digital Mental Health Lab · Department of Psychology, University of Rhode Island
+    right: |
+      Social Science Research Center, Room 121 · [christopher.beevers@uri.edu](mailto:christopher.beevers@uri.edu)
+
+format:
+  html:
+    theme: [cosmo, theme.scss]
+    css: styles.css
+    include-in-header: header.html
+    toc: false
+    anchor-sections: false
