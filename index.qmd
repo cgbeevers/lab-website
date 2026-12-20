@@ -1,0 +1,68 @@
+---
+title: "URI Digital Mental Health Lab"
+pagetitle: "URI Digital Mental Health Lab"
+body-classes: home
+page-layout: full
+title-block-style: none
+listing:
+  id: latest-news
+  contents: "news/*.qmd"
+  sort: "date desc"
+  type: default
+  max-items: 3
+  fields: [date, title, description]
+  date-format: "MMMM D, YYYY"
+---
+
+```{=html}
+<div class="hero column-screen">
+  <div class="hero-in">
+    <div>
+      <h1>URI Digital Mental Health Lab</h1>
+      <div class="sub">Passive sensing and digital interventions for mood and anxiety</div>
+      <p>We study how everyday digital signals, such as the way people speak and how they move through their day, can reveal changes in mood and anxiety. Then we use those signals to deliver support that is scalable, timely and personalized.</p>
+      <div class="btns">
+        <a class="p" href="research.html">Our research</a>
+        <a class="s" href="join.html">Join the lab</a>
+      </div>
+    </div>
+    <img class="hero-art" src="images/hero.svg" alt="A voice waveform flows into a location trace with waypoints, which leads to a phone showing a supportive check-in">
+  </div>
+</div>
+```
+
+::: {style="max-width:1240px;margin:0 auto;padding:0 max(5vw,16px)"}
+
+## What we study
+
+::: {.lede}
+Most mental health care still depends on occasional clinic visits and questionnaires. Our goal is to measure mood and anxiety continuously and with little burden, and to use those measurements to decide who needs help, when, and what kind.
+:::
+
+::: {.cards}
+::: {.card-x}
+### [Voice and passive sensing](research.qmd#voice-and-passive-sensing) {.unnumbered}
+Speech features, smartphone GPS and other passive data that track symptoms in daily life.
+:::
+::: {.card-x}
+### [Scalable digital interventions](research.qmd#scalable-digital-interventions) {.unnumbered}
+Internet-delivered CBT and attention training that reach people outside the clinic.
+:::
+::: {.card-x}
+### [Precision and prediction](research.qmd#precision-and-prediction) {.unnumbered}
+Who benefits from which intervention, and which daily patterns signal change.
+:::
+::: {.card-x}
+### [Mechanisms of mood and anxiety](research.qmd#mechanisms-of-mood-and-anxiety) {.unnumbered}
+The thinking patterns that keep depression and anxiety going.
+:::
+:::
+
+## Latest news
+
+::: {#latest-news}
+:::
+
+[All news](news.qmd)
+
+:::
