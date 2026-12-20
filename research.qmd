@@ -16,6 +16,7 @@ We also study conversational assessment, in which people describe how they are d
 
 - [Voice-derived speech features of anhedonia in adults with depression](https://doi.org/10.2196/94315) (2026)
 - [Conversational assessment using artificial intelligence is as clinically useful as depression scales and preferred by users](https://doi.org/10.1016/j.jad.2024.01.212) (2024)
+- [Improving prediction of real-time loneliness and companionship type using geosocial features of personal smartphone data](https://doi.org/10.1016/j.smhl.2021.100180) (2021)
 
 ## Scalable digital interventions
 
