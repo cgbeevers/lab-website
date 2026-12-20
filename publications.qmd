@@ -42,6 +42,7 @@ Put lab members in **bold**.
 ## 2021
 
 - **Beevers CG**, Hsu KJ, Schnyer DM, Smits JAJ, Shumake J. [Change in negative attention bias mediates the association between attention bias modification training and depression symptom improvement](https://doi.org/10.1037/ccp0000683). *Journal of Consulting and Clinical Psychology*.
+- Wu C, Barczyk AN, Craddock RC, Harari GM, Thomaz E, Shumake JD, **Beevers CG**, Gosling SD, Schnyer DM. [Improving prediction of real-time loneliness and companionship type using geosocial features of personal smartphone data](https://doi.org/10.1016/j.smhl.2021.100180). *Smart Health*.
 - Furukawa TA, Suganuma A, Ostinelli EG, et al., including **Beevers CG**. [Dismantling, optimising, and personalising internet cognitive behavioural therapy for depression: A systematic review and component network meta-analysis using individual participant data](https://doi.org/10.1016/S2215-0366%2821%2900077-8). *The Lancet Psychiatry*.
 
 ## 2007
