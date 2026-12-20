@@ -1,0 +1,49 @@
+---
+title: "Research"
+---
+
+::: {.lede}
+Most mental health care still depends on occasional clinic visits and questionnaires. Our goal is to measure mood and anxiety continuously and with little burden, and to use those measurements to decide who needs help, when, and what kind. Our work falls into four connected areas.
+:::
+
+## Voice and passive sensing
+
+Speech carries information about mood that self-report misses. How much someone says, how varied their pitch is, and the words they choose can all shift with depression and anhedonia. We extract acoustic, prosodic and language features from recorded speech, and we are pairing them with smartphone GPS and other passively collected data to track symptoms in daily life without adding work for participants.
+
+We also study conversational assessment, in which people describe how they are doing in their own words instead of filling out a questionnaire.
+
+**Key papers**
+
+- [Voice-derived speech features of anhedonia in adults with depression](https://doi.org/10.2196/94315) (2026)
+- [Conversational assessment using artificial intelligence is as clinically useful as depression scales and preferred by users](https://doi.org/10.1016/j.jad.2024.01.212) (2024)
+
+## Scalable digital interventions
+
+Most people with depression or anxiety never receive evidence-based care. We develop and test treatments that can reach people outside the clinic, including internet-delivered cognitive behavioral therapy and attention training programs. Current work includes testing the Deprexis program with veterans, studying how digital treatment can fit into health systems, and comparing traditional and gamified versions of attention training.
+
+**Key papers**
+
+- [Deprexis for veteran depression: Open-label pilot trial](https://doi.org/10.2196/86899) (2026)
+- [A qualitative study of digital CBT for veteran depression](https://doi.org/10.1016/j.psychres.2026.117176) (2026)
+- [Efficacy of traditional and gamified attention bias modification for depression: Study protocol](https://doi.org/10.1016/j.cct.2024.107797) (2025)
+- [Efficacy of attention bias modification training for depressed adults: A randomized clinical trial](https://doi.org/10.1017/S0033291721000702) (2022)
+
+## Precision and prediction
+
+Not every treatment works for every person. Using machine learning and intensive longitudinal data, we ask who benefits from which intervention and which daily patterns signal that symptoms are about to change. We pay close attention to building models that hold up in new samples, since small datasets and noisy measures can make predictions look better than they are.
+
+**Key papers**
+
+- [Machine learning meta-analysis identifies individual characteristics moderating cognitive intervention efficacy](https://doi.org/10.1038/s41746-025-01449-w) (2025)
+- [Complex emotion dynamics contribute to the prediction of depression](https://doi.org/10.1007/s42761-024-00249-x) (2024)
+- [Not just "big" data: Developing prognostic models for digital interventions](https://doi.org/10.1016/j.brat.2022.104086) (2022)
+
+## Mechanisms of mood and anxiety
+
+We study the thinking patterns that keep depression and anxiety going, such as biased attention, negative interpretations, rumination and self-critical thoughts. A recent focus is how much these patterns differ from person to person, which matters for deciding whom a given intervention should target.
+
+**Key papers**
+
+- [Who exhibits cognitive biases? Mapping heterogeneity in attention, interpretation, and rumination in depression](https://doi.org/10.1037/abn0001082) (2026)
+- [Negative self-referent cognition predicts future depression symptom change](https://doi.org/10.1080/02699931.2024.2400298) (2025)
+- [Change in negative attention bias mediates the association between attention training and symptom improvement](https://doi.org/10.1037/ccp0000683) (2021)
