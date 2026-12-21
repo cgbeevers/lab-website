@@ -96,11 +96,13 @@ Jason builds statistical and machine learning models from longitudinal data to p
 
 Former lab members and where they are now.
 
-### Postdoctoral fellows {.unnumbered}
+### Postdoctoral fellows and research faculty {.unnumbered}
 
 - **Kean Hsu, PhD:** Assistant Professor of Psychology, National University of Singapore
 - **Igor Marchetti, PhD:** Associate Professor of Clinical Psychology, University of Trieste, Italy
 - **Congyu (Peter) Wu, PhD:** Assistant Professor of Systems Science and Industrial Engineering, Binghamton University
+- **Kimberly Ray, PhD:** Research Scientist, University of Texas at Austin
+- **Kari Nations, PhD:** Psychologist, Multiple Sclerosis and Neuroimmunology Center, Dell Medical School, University of Texas at Austin
 
 ### Graduate students {.unnumbered}
 
@@ -109,3 +111,8 @@ Former lab members and where they are now.
 - **Seth Disner, PhD:** Assistant Professor of Psychiatry, University of Minnesota, and Staff Psychologist, Minneapolis VA Health Care System
 - **Alissa Ellis, PhD:** Clinical neuropsychologist, Department of Psychiatry, UCLA Semel Institute
 - **Peter Clasen, PhD:** Research manager, Google
+- **Jenna Baddeley, PhD:** Staff Psychologist, Ralph H. Johnson VA Medical Center, Charleston, South Carolina
+- **Justin Dainer-Best, PhD:** Associate Professor of Psychology, Bard College
+- **Rahel Pearson, PhD:** Psychologist, Central Texas Veterans Health Care System
+- **Maria Dekhtyar, PhD:** Postdoctoral fellow, Pagulayan Research Group, University of Washington
+- **Mackenzie Zisser, PhD:** Postdoctoral clinician, Anxiety and Panic Disorders Clinic of Santa Barbara
