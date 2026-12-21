@@ -9,7 +9,9 @@ We welcome people interested in technology, data science and clinical psychology
 ::: {.cards}
 ::: {.card-x}
 ### Prospective graduate students {.unnumbered}
-Dr. Beevers mentors students through URI's Clinical Psychology PhD program. He is not accepting new doctoral students for the 2027–2028 academic year. Check his [faculty profile](https://web.uri.edu/psychology/meet/christopher-g-beevers/) for updates on future years.
+Dr. Beevers mentors students through URI's [Clinical Psychology PhD program](https://web.uri.edu/psychology/academics/ph-d-program/clinical-psychology/). He is not accepting new doctoral students for the 2027–2028 academic year. Check his [faculty profile](https://web.uri.edu/psychology/meet/christopher-g-beevers/) for updates on future years.
+
+Applications go through the URI Graduate School and are usually due December 1. See the program's [admission page](https://web.uri.edu/psychology/academics/ph-d-program/clinical-psychology/admission/) for requirements and this year's deadline.
 :::
 ::: {.card-x}
 ### Postdoctoral fellows {.unnumbered}
