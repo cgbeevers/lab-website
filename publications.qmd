@@ -16,6 +16,7 @@ Put lab members in **bold**.
 
 ## 2026
 
+- He Q, Zhang J, **Beevers CG**, Brown DMY. [Associations and interactions between genetic vulnerability and physical activity with MDD in the All of Us Research Program](https://doi.org/10.1038/s44220-026-00738-x). *Nature Mental Health*.
 - **Beevers CG**, Stewart RA, Brady O, Hsu KJ. [Voice-derived speech features of anhedonia in adults with depression: Exploratory secondary analysis of a semistructured clinical interview](https://doi.org/10.2196/94315). *JMIR Formative Research*.
 - Pearson R, Harris E, Metts A, **Beevers CG**, Pfeiffer PN, Creech S. [Deprexis for veteran depression: Open-label pilot trial examining feasibility, acceptability, and preliminary efficacy](https://doi.org/10.2196/86899). *JMIR Formative Research*.
 - Pearson R, Mignogna J, Metts A, **Beevers CG**, Post EP, Creech SK. [A qualitative study of digital CBT for veteran depression: Treatment experiences and recommendations for healthcare system integration](https://doi.org/10.1016/j.psychres.2026.117176). *Psychiatry Research*.
