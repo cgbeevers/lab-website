@@ -88,7 +88,7 @@ Michael earned his PhD in clinical psychology in the Mood Disorders Lab at UT Au
 ### Jason Shumake, PhD {.unnumbered}
 [Data scientist, Austin, Texas]{.role}
 
-Jason builds statistical and machine learning models from longitudinal data to predict behavior and treatment response. He has been a close collaborator of the lab for many years, working with brain imaging, eye tracking, passive sensing and self-report data. He supports the lab's NIMH-funded trial comparing traditional and gamified attention bias modification for depression (R01MH131750).
+Jason builds statistical and machine learning models from longitudinal data to predict behavior and treatment response. He has been a close collaborator of the lab for many years, working with brain imaging, eye tracking, passive sensing and self-report data. He supports the lab's NIMH-funded trial comparing traditional and gamified attention bias modification for depression (R01MH131750). [LinkedIn](https://www.linkedin.com/in/jasonshumake/)
 :::
 :::
 
@@ -113,6 +113,6 @@ Former lab members and where they are now.
 - **Peter Clasen, PhD:** Research manager, Google
 - **Jenna Baddeley, PhD:** Staff Psychologist, Ralph H. Johnson VA Medical Center, Charleston, South Carolina
 - **Justin Dainer-Best, PhD:** Associate Professor of Psychology, Bard College
-- **Rahel Pearson, PhD:** Psychologist, Central Texas Veterans Health Care System
+- **Rahel Pearson, PhD:** [Clinical psychologist](https://drpearsonpsychology.com/about), Washington, DC, and VA-funded investigator, Central Texas Veterans Health Care System
 - **Maria Dekhtyar, PhD:** Postdoctoral fellow, Pagulayan Research Group, University of Washington
 - **Mackenzie Zisser, PhD:** Postdoctoral fellow, [Anxiety and Panic Disorders Clinic of Santa Barbara](https://anxietysantabarbara.com/our-clinicians)
