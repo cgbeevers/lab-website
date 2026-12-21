@@ -39,13 +39,13 @@ Dr. Beevers continues to advise these students in the Clinical Psychology PhD pr
 
 ::: {.cards}
 ::: {.card-x}
-### Andrew Levihn-Coon, B.A. {.unnumbered}
+### Andrew Levihn-Coon, M.A. {.unnumbered}
 [PhD student, Clinical Psychology, UT Austin]{.role}
 
 Andrew studies behavior change interventions for depression, such as exercise, sleep and social engagement, and how mobile sensing data can be used to personalize treatment.
 :::
 ::: {.card-x}
-### Rachel Weisenburger, B.A. {.unnumbered}
+### Rachel Weisenburger, M.A. {.unnumbered}
 [PhD student, Clinical Psychology, UT Austin]{.role}
 
 Rachel studies cognitive biases and negative self-referent thinking in depression, how they shape self-view and relationships, and new ways of assessing depression, including conversational assessment.
@@ -82,7 +82,7 @@ One or two sentences on research interests.
 ### Michael Mullarkey, PhD {.unnumbered}
 [Computer engineer, Denver, Colorado]{.role}
 
-Mike earned his PhD in clinical psychology in the Mood Disorders Lab at UT Austin and now builds data science and machine learning systems for digital mental health. He collaborates with the lab on prediction modeling and scalable digital tools. [Website](https://mcmullarkey.github.io/) · [LinkedIn](https://www.linkedin.com/in/mcmullarkey/)
+Michael earned his PhD in clinical psychology in the Mood Disorders Lab at UT Austin and now builds data science and machine learning systems for digital mental health. He collaborates with the lab on prediction modeling and scalable digital tools. [Website](https://mcmullarkey.github.io/) · [LinkedIn](https://www.linkedin.com/in/mcmullarkey/)
 :::
 ::: {.card-x}
 ### Jason Shumake, PhD {.unnumbered}
