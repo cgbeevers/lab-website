@@ -1,13 +1,17 @@
 ---
 title: "Physical activity may buffer genetic risk for depression"
 date: 2026-12-20
-description: "A new paper in Nature Mental Health uses genetic and Fitbit data from the All of Us Research Program."
+description: "A new paper in Nature Mental Health uses genome sequencing and Fitbit data from 23,517 All of Us participants."
 ---
 
 A new paper in *Nature Mental Health* asks how genetic risk for depression and everyday physical activity work together. The study was led by Qiliang He (University of Texas at San Antonio) and Denver Brown (Kansas State University), with Jennifer Zhang (Vanderbilt Health) and Dr. Beevers.
 
-The team used data from the NIH's All of Us Research Program, combining genetic data, electronic health records and surveys with long-term Fitbit data on daily steps and minutes of moderate-to-vigorous activity.
+The team analyzed 23,517 adults in the NIH's All of Us Research Program who had whole-genome sequencing and long-term Fitbit data, averaging more than a year and a half of wear per person. Physical activity was measured as daily steps and daily minutes of moderate-to-vigorous activity. Depression was identified from both electronic health records and participants' own reports.
 
-Genetic vulnerability and physical activity were each linked to major depressive disorder, largely independently of each other. They did interact for symptom severity, though: among more active adults, genetic risk was less strongly tied to how severe depression symptoms were. The findings point to physical activity as a possible way to offset genetic vulnerability, and as a target for more personalized mental health care.
+**Both genes and activity mattered for depression risk.** Each standard deviation of higher polygenic risk was linked to about 40% higher odds of major depression. Each extra 30 minutes a day of moderate-to-vigorous activity was linked to about 26% lower odds, and each extra 1,000 steps a day to about 11% lower odds. These two influences were independent: activity was protective at every level of genetic risk.
 
-He Q, Zhang J, **Beevers CG**, Brown DMY. [Associations and interactions between genetic vulnerability and physical activity with MDD in the All of Us Research Program](https://doi.org/10.1038/s44220-026-00738-x). *Nature Mental Health* (2026).
+**Activity weakened the link between genes and symptom severity.** Higher genetic risk was also linked to more severe depression in health records, but that link was weaker among more active people. The pattern held for every activity measure and for both ways the team defined severity. It suggests that people at higher genetic risk may benefit most from staying active.
+
+The analyses included participants of European genetic ancestry, and the data are observational, so the next step is testing whether the pattern holds in more diverse samples and in intervention studies.
+
+He Q, Zhang J, **Beevers CG**, Brown DMY. [Associations and interactions between genetic vulnerability and physical activity with MDD in the All of Us Research Program](https://doi.org/10.1038/s44220-026-00738-x). *Nature Mental Health* 4, 1866–1876 (2026).
