@@ -5,6 +5,15 @@ project:
 website:
   title: "URI Digital Mental Health Lab"
   description: "Passive sensing and digital interventions for mood and anxiety, at the University of Rhode Island."
+  site-url: "https://cgbeevers.github.io/lab-website/"
+  favicon: images/favicon.png
+  open-graph:
+    image: images/og-image.jpg
+    image-width: 1200
+    image-height: 630
+  twitter-card:
+    image: images/og-image.jpg
+    card-style: summary_large_image
   search: true
   navbar:
     background: "#002147"
