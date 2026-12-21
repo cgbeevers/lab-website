@@ -48,3 +48,7 @@ We study the thinking patterns that keep depression and anxiety going, such as b
 - [Who exhibits cognitive biases? Mapping heterogeneity in attention, interpretation, and rumination in depression](https://doi.org/10.1037/abn0001082) (2026)
 - [Negative self-referent cognition predicts future depression symptom change](https://doi.org/10.1080/02699931.2024.2400298) (2025)
 - [Change in negative attention bias mediates the association between attention training and symptom improvement](https://doi.org/10.1037/ccp0000683) (2021)
+
+## Funding
+
+Our research is supported by the National Institute of Mental Health (R01MH131750).
